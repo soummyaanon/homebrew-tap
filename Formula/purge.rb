@@ -1,8 +1,8 @@
 class Purge < Formula
   desc "Reclaim the regenerable junk on your Mac: build output, caches, Xcode, agents"
   homepage "https://purge.bixai.dev/"
-  url "https://registry.npmjs.org/purge-cli/-/purge-cli-0.9.0.tgz"
-  sha256 "16471b7b061fc06e4adb1b036a7e6328533df11bb1d24dfb752b3d60870efb28"
+  url "https://registry.npmjs.org/purge-cli/-/purge-cli-0.10.0.tgz"
+  sha256 "4a44339b7432902b4cf76ae8591ea4935805ca6b264cec1da7f3445b7919b9c0"
   license "MIT"
 
   depends_on :macos
